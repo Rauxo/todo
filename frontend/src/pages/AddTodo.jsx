@@ -18,7 +18,7 @@ function AddTodo() {
 
     try {
       const res = await axios.post(
-        "http://localhost:5000/api/todo/add",
+        "https://todo-vz6m.onrender.com/api/todo/add",
         {
           title,
           description,

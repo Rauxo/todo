@@ -3,7 +3,9 @@ import axios from "axios";
 import toast from "react-hot-toast";
 
 const AuthContext = createContext();
-const BASE_URL = "http://localhost:5000";
+// const BASE_URL = "http://localhost:5000";
+const BASE_URL = "https://todo-vz6m.onrender.com";
+
 axios.defaults.withCredentials = true;
 
 export const AuthProvider = ({ children }) => {

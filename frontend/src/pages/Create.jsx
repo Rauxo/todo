@@ -19,7 +19,7 @@ function Create() {
     try {
       setLoading(true);
 
-      await axios.post("http://localhost:5000/api/auth/create", {
+      await axios.post("https://todo-vz6m.onrender.com/api/auth/create", {
         name,
         email,
         password,
@@ -43,7 +43,7 @@ function Create() {
       setLoading(true);
 
       const res = await axios.post(
-        "http://localhost:5000/api/auth/verify-otp",
+        "https://todo-vz6m.onrender.com/api/auth/verify-otp",
         {
           email,
           otp,

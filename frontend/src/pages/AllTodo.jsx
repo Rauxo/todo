@@ -13,7 +13,7 @@ function AllTodo() {
     try {
       const newStatus = !currentStatus;
 
-      await axios.post(`http://localhost:5000/api/todo/mark/${id}`, {
+      await axios.post(`https://todo-vz6m.onrender.com/api/todo/mark/${id}`, {
         isChecked: newStatus,
       });
 
@@ -35,7 +35,7 @@ function AllTodo() {
   // Fetch Completion %
   const fetchPercentage = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/todo/rate");
+      const res = await axios.get("https://todo-vz6m.onrender.com/api/todo/rate");
       setPercentage(res.data.data);
     } catch (error) {
       console.log(error);
@@ -46,7 +46,7 @@ function AllTodo() {
   // Fetch Todos
   const fetchTodo = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/todo/all");
+      const res = await axios.get("https://todo-vz6m.onrender.com/api/todo/all");
       setTodos(res.data.data);
     } catch (error) {
       toast.error("Something went wrong.");
@@ -56,7 +56,7 @@ function AllTodo() {
   // Delete Todo
   const handleDelete = async (id) => {
     try {
-      await axios.delete(`http://localhost:5000/api/todo/delete/${id}`);
+      await axios.delete(`https://todo-vz6m.onrender.com/api/todo/delete/${id}`);
 
       setTodos((prev) =>
         prev.filter((todo) => todo._id !== id)
