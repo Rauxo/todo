@@ -11,7 +11,7 @@ const app = express();
 const PORT = process.env.PORT;
 app.use(
   cors({
-    origin: ["http://localhost:5173", "https://todo-vz6m.onrender.com"],
+    origin: ["http://localhost:5173", "https://whichtodo.netlify.app"],
     credentials: true,
   }),
 );
